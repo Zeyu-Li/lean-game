@@ -1,0 +1,1 @@
+apply pow_zero

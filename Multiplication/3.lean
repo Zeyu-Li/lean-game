@@ -1,0 +1,21 @@
+rw [add_comm]
+induction b with d hd
+repeat rw [mul_zero]
+rw [add_zero]
+rfl
+rw [mul_succ]
+rw [hd]
+rw [mul_succ]
+rw [succ_eq_add_one]
+rw[succ_eq_add_one]
+rw [add_assoc]
+rw [← add_assoc d]
+rw [add_assoc]
+rw [add_assoc]
+rw [add_comm a 1]
+rw [← add_assoc (a * d) 1 a]
+rw [add_assoc (a * d) 1 a]
+rw [add_comm 1 a]
+rw [← add_assoc (a * d) a 1]
+rw [add_comm (a * d + a) 1]
+rfl

@@ -1,0 +1,809 @@
+{
+  "inventory": [
+    "rfl",
+    "Eq",
+    "nth_rw",
+    "repeat",
+    "rw",
+    "MyNat.four_eq_succ_three",
+    "MyNat.one_eq_succ_zero",
+    "MyNat.three_eq_succ_two",
+    "MyNat.two_eq_succ_one",
+    "MyNat",
+    "MyNat.add_zero",
+    "Add",
+    "MyNat.add_succ",
+    "MyNat.succ_eq_add_one",
+    "induction",
+    "MyNat.zero_add",
+    "MyNat.succ_add",
+    "MyNat.add_comm",
+    "MyNat.add_assoc",
+    "MyNat.add_right_comm",
+    "exact",
+    "apply",
+    "MyNat.succ_inj",
+    "intro",
+    "Ne",
+    "MyNat.zero_ne_succ",
+    "MyNat.zero_ne_one",
+    "symm",
+    "MyNat.one_ne_zero",
+    "MyNat.mul_succ",
+    "MyNat.mul_zero",
+    "Mul",
+    "MyNat.mul_one",
+    "MyNat.zero_mul",
+    "MyNat.succ_mul",
+    "MyNat.mul_comm",
+    "MyNat.one_mul",
+    "MyNat.two_mul",
+    "MyNat.mul_add",
+    "MyNat.add_mul",
+    "MyNat.mul_assoc",
+    "MyNat.add_right_cancel",
+    "MyNat.add_left_cancel",
+    "MyNat.add_left_eq_self",
+    "MyNat.add_right_eq_self",
+    "cases",
+    "MyNat.add_right_eq_zero",
+    "MyNat.add_left_eq_zero",
+    "MyNat.add_left_comm",
+    "simp",
+    "simp_add",
+    "MyNat.pred_succ",
+    "MyNat.pow_zero",
+    "Pow",
+    "MyNat.zero_pow_zero",
+    "MyNat.pow_succ",
+    "MyNat.zero_pow_succ",
+    "MyNat.pow_one",
+    "trivial",
+    "MyNat.is_zero_succ",
+    "MyNat.is_zero_zero",
+    "MyNat.succ_ne_zero",
+    "contrapose",
+    "MyNat.succ_ne_succ",
+    "decide",
+    "MyNat.one_pow",
+    "MyNat.pow_two",
+    "MyNat.pow_add",
+    "MyNat.mul_pow",
+    "MyNat.pow_pow",
+    "MyNat.add_sq",
+    "xyzzy"
+  ],
+  "difficulty": 2,
+  "readIntro": false,
+  "data": {
+    "Tutorial": {
+      "1": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rfl"
+        ]
+      },
+      "2": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [h]",
+          "rfl"
+        ]
+      },
+      "3": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [two_eq_succ_one]",
+          "rw [one_eq_succ_zero]",
+          "rfl"
+        ]
+      },
+      "4": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [← one_eq_succ_zero]",
+          "rw [← two_eq_succ_one]",
+          "rfl"
+        ]
+      },
+      "5": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [add_zero]",
+          "rw [add_zero]",
+          "rfl"
+        ]
+      },
+      "6": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "repeat rw [add_zero]",
+          "rfl"
+        ]
+      },
+      "7": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [one_eq_succ_zero]",
+          "rw [add_succ]",
+          "rw [add_zero]",
+          "rfl"
+        ]
+      },
+      "8": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [ two_eq_succ_one]",
+          "rw [one_eq_succ_zero]",
+          "rw [add_succ]",
+          "rw [add_succ]",
+          "rw [add_zero]",
+          "rw [<- one_eq_succ_zero]",
+          "rw [<- two_eq_succ_one]",
+          "rw [<- three_eq_succ_two]",
+          "rw [<- four_eq_succ_three]",
+          "rfl"
+        ]
+      },
+      "readIntro": true
+    },
+    "Addition": {
+      "1": {
+        "selections": [],
+        "completed": true,
+        "help": [
+          3,
+          4
+        ],
+        "proof": [
+          "induction n with d hd",
+          "rw [add_zero]",
+          "rfl",
+          "rw [add_succ]",
+          "rw [hd]",
+          "rfl"
+        ]
+      },
+      "2": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "induction b with d hd",
+          "rw [add_zero]",
+          "rw [add_zero]",
+          "rfl",
+          "repeat rw [add_succ]",
+          "rw [hd]",
+          "rfl"
+        ]
+      },
+      "3": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "induction b with d hd",
+          "rw [zero_add]",
+          "rw [add_zero]",
+          "rfl",
+          "repeat rw [succ_add]",
+          "rw [add_succ]",
+          "rw [hd]",
+          "rfl"
+        ]
+      },
+      "4": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "induction a with d hd",
+          "rw [zero_add]",
+          "rw [zero_add]",
+          "rfl",
+          "repeat rw [succ_add]",
+          "rw [hd]",
+          "rfl"
+        ]
+      },
+      "5": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "repeat rw [add_assoc]",
+          "rw [add_comm b c]",
+          "rfl"
+        ]
+      },
+      "readIntro": true
+    },
+    "Implication": {
+      "1": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "exact h1"
+        ]
+      },
+      "2": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "repeat rw [zero_add] at h",
+          "exact h"
+        ]
+      },
+      "3": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "apply h2 at h1",
+          "exact h1"
+        ]
+      },
+      "4": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [four_eq_succ_three] at h",
+          "rw [<- succ_eq_add_one ] at h",
+          "apply succ_inj at h",
+          "exact h"
+        ]
+      },
+      "5": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "apply succ_inj",
+          "rw [succ_eq_add_one]",
+          "rw [four_eq_succ_three] at h",
+          "exact h"
+        ]
+      },
+      "6": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "intro h",
+          "exact h"
+        ]
+      },
+      "7": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "intro h",
+          "apply succ_inj",
+          "repeat rw [succ_eq_add_one]",
+          "exact h"
+        ]
+      },
+      "8": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "apply h2 h1"
+        ]
+      },
+      "9": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "intro h",
+          "rw [one_eq_succ_zero] at h",
+          "apply zero_ne_succ at h",
+          "exact h"
+        ]
+      },
+      "10": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "intro h",
+          "symm at h",
+          "apply zero_ne_one at h",
+          "exact h"
+        ]
+      },
+      "11": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "intro h",
+          "repeat rw [add_succ] at h",
+          "rw [add_zero] at h",
+          "repeat apply succ_inj at h",
+          "apply zero_ne_succ at h",
+          "exact h"
+        ]
+      },
+      "readIntro": true
+    },
+    "Multiplication": {
+      "1": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [one_eq_succ_zero]",
+          "rw [mul_succ]",
+          "rw [mul_zero]",
+          "rw [zero_add]",
+          "rfl"
+        ]
+      },
+      "2": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "induction m with d hd",
+          "rw [mul_zero]",
+          "rfl",
+          "rw [mul_succ]",
+          "rw [hd]",
+          "rw [add_zero]",
+          "rfl"
+        ]
+      },
+      "3": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [add_comm]",
+          "induction b with d hd",
+          "repeat rw [mul_zero]",
+          "rw [add_zero]",
+          "rfl",
+          "rw [mul_succ]",
+          "rw [hd]",
+          "rw [mul_succ]",
+          "rw [succ_eq_add_one]",
+          "rw[succ_eq_add_one]",
+          "rw [add_assoc]",
+          "rw [← add_assoc d]",
+          "rw [add_assoc]",
+          "rw [add_assoc]",
+          "rw [add_comm a 1]",
+          "rw [← add_assoc (a * d) 1 a]",
+          "rw [add_assoc (a * d) 1 a]",
+          "rw [add_comm 1 a]",
+          "rw [← add_assoc (a * d) a 1]",
+          "rw [add_comm (a * d + a) 1]",
+          "rfl"
+        ]
+      },
+      "4": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "induction b with d hd",
+          "rw [mul_zero]",
+          "rw [zero_mul]",
+          "rfl",
+          "\nrw [mul_succ]\nrw [hd]\nrw [succ_mul]",
+          "rfl"
+        ]
+      },
+      "5": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [mul_comm]",
+          "rw [mul_one]",
+          "rfl"
+        ]
+      },
+      "6": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [mul_comm]",
+          "rw [MyNat.two_eq_succ_one]",
+          "rw [mul_succ]",
+          "rw [mul_one]",
+          "rfl"
+        ]
+      },
+      "7": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "induction a with d hd",
+          "repeat rw [zero_mul]",
+          "rw [zero_add]",
+          "rfl",
+          "rw [succ_mul]",
+          "rw [succ_mul]",
+          "rw [add_mul]"
+        ]
+      },
+      "8": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [mul_comm]",
+          "rw [mul_add]",
+          "rw [mul_comm]",
+          "rw [mul_comm c b]",
+          "rfl"
+        ]
+      },
+      "9": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "induction a with d hd",
+          "repeat rw [zero_mul]",
+          "rfl",
+          "repeat rw [succ_mul]",
+          "rw [add_mul]",
+          "rw [hd]",
+          "rfl"
+        ]
+      },
+      "readIntro": true
+    },
+    "AdvAddition": {
+      "1": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "intro",
+          "induction n with d hd over a_1",
+          "repeat rw [add_zero] at a_1",
+          "apply a_1",
+          "repeat rw [add_succ] at a_1",
+          "apply succ_inj at a_1",
+          "apply hd at a_1",
+          "apply a_1"
+        ]
+      },
+      "2": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "intro",
+          "induction n with d hd",
+          "repeat rw [zero_add] at a_1",
+          "exact a_1",
+          "repeat rw [succ_add] at a_1",
+          "apply succ_inj at a_1",
+          "apply hd at a_1",
+          "exact a_1"
+        ]
+      },
+      "3": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "intro",
+          "induction y with h hd",
+          "rw [add_zero] at a",
+          "apply a",
+          "rw [add_succ] at a",
+          "apply succ_inj at a",
+          "apply hd at a",
+          "apply a"
+        ]
+      },
+      "4": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [add_comm]",
+          "apply add_left_eq_self"
+        ]
+      },
+      "5": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "cases b with d",
+          "rw [add_zero]",
+          "intro",
+          "exact a_1",
+          "rw [add_succ]",
+          "intro",
+          "symm at a_1",
+          "apply zero_ne_succ at a_1",
+          "cases a_1"
+        ]
+      },
+      "6": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "cases a with d",
+          "rw [zero_add]",
+          "intro",
+          "exact a",
+          "rw [succ_add]",
+          "intro",
+          "symm at a",
+          "apply zero_ne_succ at a",
+          "cases a"
+        ]
+      },
+      "readIntro": true
+    },
+    "Algorithm": {
+      "1": {
+        "selections": [],
+        "completed": true,
+        "help": [],
+        "proof": [
+          "rw [← add_assoc]",
+          "rw [add_comm a b]",
+          "rw [add_assoc]",
+          "rfl"
+        ]
+      },
+      "2": {
+        "proof": [
+          "repeat rw [add_assoc]",
+          "rw [add_left_comm b c]",
+          "rw [add_comm b d]",
+          "rfl"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "3": {
+        "proof": [
+          "simp [add_left_comm, add_comm]"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "4": {
+        "proof": [
+          "simp_add"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "5": {
+        "proof": [
+          "rw [← pred_succ a]",
+          "rw [← pred_succ b]",
+          "rw [h]",
+          "rfl"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "6": {
+        "proof": [
+          "intro h",
+          "rw [← is_zero_succ a]",
+          "rw [is_zero_succ]",
+          "trivial"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "7": {
+        "proof": [
+          "contrapose h",
+          "apply succ_inj at h",
+          "apply h"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "8": {
+        "proof": [
+          "decide"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "9": {
+        "proof": [
+          "decide"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "readIntro": true
+    },
+    "Power": {
+      "1": {
+        "proof": [
+          "apply pow_zero"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "2": {
+        "proof": [
+          "rw [pow_succ]",
+          "rw [mul_zero]",
+          "rfl"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "3": {
+        "proof": [
+          "rw [one_eq_succ_zero]",
+          "rw [pow_succ]",
+          "rw [pow_zero]",
+          "rw [one_mul]",
+          "rfl"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "4": {
+        "proof": [
+          "induction m with h hd",
+          "rw [pow_zero]",
+          "rfl",
+          "rw [pow_succ]",
+          "rw [mul_one]",
+          "apply hd"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "5": {
+        "proof": [
+          "rw [two_eq_succ_one]",
+          "rw [pow_succ]",
+          "rw [pow_one]",
+          "rfl"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "6": {
+        "proof": [
+          "induction n with d hd",
+          "simp",
+          "rw [pow_zero]",
+          "rw [mul_one]",
+          "rfl",
+          "rw [pow_succ]",
+          "rw [add_succ]",
+          "rw [pow_succ]",
+          "rw [hd]",
+          "rw [mul_assoc]",
+          "rfl"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "7": {
+        "proof": [
+          "induction n with d hd",
+          "repeat rw [pow_zero]",
+          "rw [mul_one]",
+          "rfl",
+          "rw [pow_succ]",
+          "rw [pow_succ]",
+          "rw [hd]",
+          "rw [pow_succ]",
+          "rw [mul_assoc]",
+          "rw [mul_comm (b^d)]",
+          "rw [mul_assoc a]",
+          "rw [← mul_assoc]",
+          "rw [mul_comm b (b^d)]",
+          "rfl"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "8": {
+        "proof": [
+          "induction n with d hd\nrw [pow_zero]\nrw [mul_zero]\nrw [pow_zero]\nrfl\nrw [mul_succ]\nrw [pow_add]\nrw [← hd]\nrw [← pow_succ]\nrfl"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "9": {
+        "proof": [
+          "/-",
+          "induction b with h hd",
+          "simp",
+          "repeat rw [mul_zero]",
+          "rw [add_zero]",
+          "rw [two_eq_succ_one]",
+          "rw [zero_pow_succ]",
+          "rw [add_zero]",
+          "rfl",
+          "-/",
+          "rw [pow_two]",
+          "rw [add_mul]",
+          "rw [mul_add]",
+          "rw [mul_add]",
+          "rw [← pow_two]",
+          "rw [← pow_two]",
+          "rw [add_assoc]",
+          "rw [← add_assoc (a*b)]",
+          "rw [mul_comm b a]",
+          "rw [← two_mul]",
+          "rw [← mul_assoc]",
+          "rw [add_comm (2 * a * b )]",
+          "rw [← add_assoc]",
+          "rfl"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "10": {
+        "proof": [
+          "sorry"
+        ],
+        "selections": [],
+        "completed": true,
+        "help": []
+      },
+      "readIntro": true
+    },
+    "LessOrEqual": {
+      "readIntro": true
+    }
+  }
+}
