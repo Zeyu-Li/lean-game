@@ -16,13 +16,13 @@ def convert(source: Path) -> int:
 
     written = 0
     root = Path(__file__).parent
-    for chapter, problems in chapters.items():
+    for chapter_number, (chapter, problems) in enumerate(chapters.items(), start=1):
         if not isinstance(chapter, str) or Path(chapter).name != chapter:
             raise ValueError(f"Invalid chapter name: {chapter!r}")
         if not isinstance(problems, dict):
             raise ValueError(f"Chapter {chapter!r} must contain a problem object")
 
-        chapter_dir = root / chapter
+        chapter_dir = root / f"{chapter_number}_{chapter}"
         chapter_dir.mkdir(exist_ok=True)
         for number, problem in problems.items():
             if not isinstance(number, str) or not number.isdecimal():
