@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 DEFAULT_SOURCE = Path(__file__).with_name(
-    "leangame-leanprover-community-nng4-2026-12-31.json"
+    "leangame-leanprover-community-nng4-2027-01-01.json"
 )
 
 
